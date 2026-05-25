@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-627767ea044425fb0b38.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "base_interfaces_demo2__py",
+					"jsonFile" : "directory-base_interfaces_demo2__py-15cc4e51801102a38624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo2/base_interfaces_demo2__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "base_interfaces_demo2__rs",
+					"jsonFile" : "directory-base_interfaces_demo2__rs-7cda83109ba2504b098e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo2/base_interfaces_demo2__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "base_interfaces_demo2",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_base_interfaces_demo2_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_base_interfaces_demo2_egg-86be079f32458bb3a751.json",
+					"name" : "ament_cmake_python_build_base_interfaces_demo2_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_base_interfaces_demo2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_base_interfaces_demo2-7eb8318ce7f2f33307d7.json",
+					"name" : "ament_cmake_python_copy_base_interfaces_demo2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_interfaces_demo2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_interfaces_demo2-9ecc77768014a90defe3.json",
+					"name" : "base_interfaces_demo2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_interfaces_demo2__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_interfaces_demo2__cpp-0338bddb58ca2e4a6949.json",
+					"name" : "base_interfaces_demo2__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "base_interfaces_demo2__py::@375ea7ce75528c3a01c3",
+					"jsonFile" : "target-base_interfaces_demo2__py-154701f18982aadd5038.json",
+					"name" : "base_interfaces_demo2__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_interfaces_demo2__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_interfaces_demo2__rosidl_generator_c-d05fb76dc9455abdc1e2.json",
+					"name" : "base_interfaces_demo2__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_interfaces_demo2__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_interfaces_demo2__rosidl_generator_py-c57532e0a274b4425f5b.json",
+					"name" : "base_interfaces_demo2__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_interfaces_demo2__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_interfaces_demo2__rosidl_typesupport_c-d2fe44351aa99e7c4982.json",
+					"name" : "base_interfaces_demo2__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_interfaces_demo2__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_interfaces_demo2__rosidl_typesupport_c__pyext-1a581034e408dfff21c6.json",
+					"name" : "base_interfaces_demo2__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_interfaces_demo2__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_interfaces_demo2__rosidl_typesupport_cpp-d5aa6e40eb07ec195f2d.json",
+					"name" : "base_interfaces_demo2__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_interfaces_demo2__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_interfaces_demo2__rosidl_typesupport_fastrtps_c-7b10b490166304de1c2f.json",
+					"name" : "base_interfaces_demo2__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_interfaces_demo2__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_interfaces_demo2__rosidl_typesupport_fastrtps_c__pyext-6b9f53505d9b07df5635.json",
+					"name" : "base_interfaces_demo2__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_interfaces_demo2__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_interfaces_demo2__rosidl_typesupport_fastrtps_cpp-3f8de2cbaef00121a2ba.json",
+					"name" : "base_interfaces_demo2__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_interfaces_demo2__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_interfaces_demo2__rosidl_typesupport_introspection_c-15315074af23b0b592d1.json",
+					"name" : "base_interfaces_demo2__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_interfaces_demo2__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_interfaces_demo2__rosidl_typesupport_introspection_c__pyext-9ccad537c0baa00c13d0.json",
+					"name" : "base_interfaces_demo2__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_interfaces_demo2__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_interfaces_demo2__rosidl_typesupport_introspection_cpp-8469b4104d6265696193.json",
+					"name" : "base_interfaces_demo2__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "base_interfaces_demo2__rs::@efaade82366a00c6b906",
+					"jsonFile" : "target-base_interfaces_demo2__rs-ceaf21b89d436d6d09a9.json",
+					"name" : "base_interfaces_demo2__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_interfaces_demo2_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_interfaces_demo2_uninstall-d5806aaa8e0916e463ac.json",
+					"name" : "base_interfaces_demo2_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-0b8ba966c8121dc9f952.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo2",
+		"source" : "/home/hi3516/Desktop/ROS2/ws02_03/src/base_interfaces_demo2"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

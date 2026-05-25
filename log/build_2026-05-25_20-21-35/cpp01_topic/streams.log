@@ -1,0 +1,56 @@
+[0.034s] Invoking command in '/home/hi3516/Desktop/ROS2/ws02_03/build/cpp01_topic': CMAKE_PREFIX_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/hi3516/Desktop/ROS2/ws02_03/build/cpp01_topic -- -j8 -l8
+[0.099s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.319s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.363s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.367s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.377s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.396s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.411s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.456s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.458s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.612s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.674s] -- Found base_interfaces_demo: 0.0.0 (/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake)
+[0.689s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.788s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.788s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/hi3516/Desktop/ROS2/ws02_03/src/cpp01_topic/include>
+[0.788s] -- Configured cppcheck exclude dirs and/or files: 
+[0.790s] -- Added test 'lint_cmake' to check CMake code style
+[0.793s] -- Added test 'uncrustify' to check C / C++ code style
+[0.793s] -- Configured uncrustify additional arguments: 
+[0.795s] -- Added test 'xmllint' to check XML markup files
+[0.796s] -- Configuring done
+[0.850s] -- Generating done
+[0.864s] -- Build files have been written to: /home/hi3516/Desktop/ROS2/ws02_03/build/cpp01_topic
+[0.955s] [35m[1mConsolidate compiler generated dependencies of target cpp_talker_string[0m
+[0.956s] [35m[1mConsolidate compiler generated dependencies of target cpp_talker_student[0m
+[0.961s] [35m[1mConsolidate compiler generated dependencies of target cpp_listener_string[0m
+[1.003s] [ 12%] [32mBuilding CXX object CMakeFiles/cpp_listener_student.dir/src/cpp_listener_student.cpp.o[0m
+[1.027s] [ 37%] Built target cpp_talker_string
+[1.044s] [ 62%] Built target cpp_listener_string
+[1.044s] [ 87%] Built target cpp_talker_student
+[10.326s] [100%] [32m[1mLinking CXX executable cpp_listener_student[0m
+[10.939s] [100%] Built target cpp_listener_student
+[10.970s] Invoked command in '/home/hi3516/Desktop/ROS2/ws02_03/build/cpp01_topic' returned '0': CMAKE_PREFIX_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/hi3516/Desktop/ROS2/ws02_03/build/cpp01_topic -- -j8 -l8
+[10.999s] Invoking command in '/home/hi3516/Desktop/ROS2/ws02_03/build/cpp01_topic': CMAKE_PREFIX_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --install /home/hi3516/Desktop/ROS2/ws02_03/build/cpp01_topic
+[11.015s] -- Install configuration: ""
+[11.016s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic/lib/cpp01_topic/cpp_talker_string
+[11.018s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic/lib/cpp01_topic/cpp_listener_string
+[11.021s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic/lib/cpp01_topic/cpp_talker_student
+[11.023s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic/lib/cpp01_topic/cpp_listener_student
+[11.039s] -- Set runtime path of "/home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic/lib/cpp01_topic/cpp_listener_student" to ""
+[11.040s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic/share/ament_index/resource_index/package_run_dependencies/cpp01_topic
+[11.040s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic/share/ament_index/resource_index/parent_prefix_path/cpp01_topic
+[11.040s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic/share/cpp01_topic/environment/ament_prefix_path.sh
+[11.042s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic/share/cpp01_topic/environment/ament_prefix_path.dsv
+[11.043s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic/share/cpp01_topic/environment/path.sh
+[11.043s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic/share/cpp01_topic/environment/path.dsv
+[11.045s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic/share/cpp01_topic/local_setup.bash
+[11.045s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic/share/cpp01_topic/local_setup.sh
+[11.045s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic/share/cpp01_topic/local_setup.zsh
+[11.045s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic/share/cpp01_topic/local_setup.dsv
+[11.047s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic/share/cpp01_topic/package.dsv
+[11.047s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic/share/ament_index/resource_index/packages/cpp01_topic
+[11.048s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic/share/cpp01_topic/cmake/cpp01_topicConfig.cmake
+[11.048s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic/share/cpp01_topic/cmake/cpp01_topicConfig-version.cmake
+[11.048s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic/share/cpp01_topic/package.xml
+[11.058s] Invoked command in '/home/hi3516/Desktop/ROS2/ws02_03/build/cpp01_topic' returned '0': CMAKE_PREFIX_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --install /home/hi3516/Desktop/ROS2/ws02_03/build/cpp01_topic
