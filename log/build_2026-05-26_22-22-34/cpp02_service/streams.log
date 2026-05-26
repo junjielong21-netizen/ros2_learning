@@ -1,0 +1,119 @@
+[0.034s] Invoking command in '/home/hi3516/Desktop/ROS2/ws02_03/build/cpp02_service': CMAKE_PREFIX_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo:/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo2:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic:/opt/ros/humble LD_LIBRARY_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/lib:/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo2/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib _=/usr/bin/env /usr/bin/cmake /home/hi3516/Desktop/ROS2/ws02_03/src/cpp02_service -DCMAKE_INSTALL_PREFIX=/home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service
+[0.064s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.274s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.322s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.326s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.336s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.350s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.370s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.417s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.420s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.583s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.641s] -- Found base_interfaces_demo: 0.0.0 (/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake)
+[0.655s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.771s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.772s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/hi3516/Desktop/ROS2/ws02_03/src/cpp02_service/include>
+[0.772s] -- Configured cppcheck exclude dirs and/or files: 
+[0.774s] -- Added test 'lint_cmake' to check CMake code style
+[0.777s] -- Added test 'uncrustify' to check C / C++ code style
+[0.777s] -- Configured uncrustify additional arguments: 
+[0.779s] -- Added test 'xmllint' to check XML markup files
+[0.781s] -- Configuring done
+[0.804s] -- Generating done
+[0.808s] -- Build files have been written to: /home/hi3516/Desktop/ROS2/ws02_03/build/cpp02_service
+[0.822s] Invoked command in '/home/hi3516/Desktop/ROS2/ws02_03/build/cpp02_service' returned '0': CMAKE_PREFIX_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo:/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo2:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic:/opt/ros/humble LD_LIBRARY_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/lib:/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo2/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib _=/usr/bin/env /usr/bin/cmake /home/hi3516/Desktop/ROS2/ws02_03/src/cpp02_service -DCMAKE_INSTALL_PREFIX=/home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service
+[0.830s] Invoking command in '/home/hi3516/Desktop/ROS2/ws02_03/build/cpp02_service': CMAKE_PREFIX_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo:/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo2:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic:/opt/ros/humble LD_LIBRARY_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/lib:/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo2/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib _=/usr/bin/env /usr/bin/cmake --build /home/hi3516/Desktop/ROS2/ws02_03/build/cpp02_service -- -j8 -l8
+[0.972s] [ 50%] [32mBuilding CXX object CMakeFiles/cpp02_service.dir/src/cpp02_service.cpp.o[0m
+[4.292s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[4.292s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[4.292s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[4.292s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[4.293s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[4.293s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[4.293s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[4.293s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[4.293s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[4.293s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[4.293s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[4.293s]                  from [01m[K/home/hi3516/Desktop/ROS2/ws02_03/src/cpp02_service/src/cpp02_service.cpp:1[m[K:
+[4.294s] [01m[K/home/hi3516/Desktop/ROS2/ws02_03/src/cpp02_service/src/cpp02_service.cpp:[m[K In member function ‘[01m[Kvoid Service::add_two_ints_service(base_interfaces_demo::srv::AddInts_Request_<std::allocator<void> >::SharedPtr, base_interfaces_demo::srv::AddInts_Response_<std::allocator<void> >::SharedPtr)[m[K’:
+[4.294s] [01m[K/home/hi3516/Desktop/ROS2/ws02_03/src/cpp02_service/src/cpp02_service.cpp:23:37:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%ld[m[K’ expects argument of type ‘[01m[Klong int[m[K’, but argument 5 has type ‘[01m[Kbase_interfaces_demo::srv::AddInts_Request_<std::allocator<void> >::_num1_type[m[K’ {aka ‘[01m[Kint[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[4.294s]    23 |     RCLCPP_INFO(this->get_logger(), [01;35m[K"Incoming request: num1=%ld, num2=%ld"[m[K, [32m[Kreq->num1[m[K, req->num2);
+[4.294s]       |                                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K  [32m[K~~~~~~~~~[m[K
+[4.294s]       |                                                                                  [32m[K|[m[K
+[4.294s]       |                                                                                  [32m[Kbase_interfaces_demo::srv::AddInts_Request_<std::allocator<void> >::_num1_type {aka int}[m[K
+[4.294s] [01m[K/home/hi3516/Desktop/ROS2/ws02_03/src/cpp02_service/src/cpp02_service.cpp:23:63:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[4.294s]    23 |     RCLCPP_INFO(this->get_logger(), "Incoming request: num1=[01;36m[K%ld[m[K, num2=%ld", req->num1, req->num2);
+[4.294s]       |                                                             [01;36m[K~~^[m[K
+[4.295s]       |                                                               [01;36m[K|[m[K
+[4.295s]       |                                                               [01;36m[Klong int[m[K
+[4.295s]       |                                                             [32m[K%d[m[K
+[4.295s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[4.295s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[4.295s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[4.295s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[4.295s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[4.295s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[4.296s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[4.296s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[4.296s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[4.296s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[4.297s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[4.297s]                  from [01m[K/home/hi3516/Desktop/ROS2/ws02_03/src/cpp02_service/src/cpp02_service.cpp:1[m[K:
+[4.297s] [01m[K/home/hi3516/Desktop/ROS2/ws02_03/src/cpp02_service/src/cpp02_service.cpp:23:37:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%ld[m[K’ expects argument of type ‘[01m[Klong int[m[K’, but argument 6 has type ‘[01m[Kbase_interfaces_demo::srv::AddInts_Request_<std::allocator<void> >::_num2_type[m[K’ {aka ‘[01m[Kint[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[4.297s]    23 |     RCLCPP_INFO(this->get_logger(), [01;35m[K"Incoming request: num1=%ld, num2=%ld"[m[K, req->num1, [32m[Kreq->num2[m[K);
+[4.297s]       |                                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K             [32m[K~~~~~~~~~[m[K
+[4.297s]       |                                                                                             [32m[K|[m[K
+[4.297s]       |                                                                                             [32m[Kbase_interfaces_demo::srv::AddInts_Request_<std::allocator<void> >::_num2_type {aka int}[m[K
+[4.297s] [01m[K/home/hi3516/Desktop/ROS2/ws02_03/src/cpp02_service/src/cpp02_service.cpp:23:73:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[4.297s]    23 |     RCLCPP_INFO(this->get_logger(), "Incoming request: num1=%ld, num2=[01;36m[K%ld[m[K", req->num1, req->num2);
+[4.298s]       |                                                                       [01;36m[K~~^[m[K
+[4.298s]       |                                                                         [01;36m[K|[m[K
+[4.298s]       |                                                                         [01;36m[Klong int[m[K
+[4.298s]       |                                                                       [32m[K%d[m[K
+[4.298s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[4.298s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[4.298s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[4.298s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[4.298s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[4.299s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[4.299s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[4.299s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[4.299s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[4.299s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[4.299s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[4.299s]                  from [01m[K/home/hi3516/Desktop/ROS2/ws02_03/src/cpp02_service/src/cpp02_service.cpp:1[m[K:
+[4.299s] [01m[K/home/hi3516/Desktop/ROS2/ws02_03/src/cpp02_service/src/cpp02_service.cpp:24:37:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%ld[m[K’ expects argument of type ‘[01m[Klong int[m[K’, but argument 5 has type ‘[01m[Kbase_interfaces_demo::srv::AddInts_Response_<std::allocator<void> >::_sum_type[m[K’ {aka ‘[01m[Kint[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[4.299s]    24 |     RCLCPP_INFO(this->get_logger(), [01;35m[K"Sending back response: [%ld]"[m[K, [32m[Kres->sum[m[K);
+[4.300s]       |                                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K  [32m[K~~~~~~~~[m[K
+[4.300s]       |                                                                          [32m[K|[m[K
+[4.300s]       |                                                                          [32m[Kbase_interfaces_demo::srv::AddInts_Response_<std::allocator<void> >::_sum_type {aka int}[m[K
+[4.300s] [01m[K/home/hi3516/Desktop/ROS2/ws02_03/src/cpp02_service/src/cpp02_service.cpp:24:64:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[4.300s]    24 |     RCLCPP_INFO(this->get_logger(), "Sending back response: [[01;36m[K%ld[m[K]", res->sum);
+[4.301s]       |                                                              [01;36m[K~~^[m[K
+[4.302s]       |                                                                [01;36m[K|[m[K
+[4.302s]       |                                                                [01;36m[Klong int[m[K
+[4.302s]       |                                                              [32m[K%d[m[K
+[5.503s] [100%] [32m[1mLinking CXX executable cpp02_service[0m
+[5.799s] [100%] Built target cpp02_service
+[5.829s] Invoked command in '/home/hi3516/Desktop/ROS2/ws02_03/build/cpp02_service' returned '0': CMAKE_PREFIX_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo:/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo2:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic:/opt/ros/humble LD_LIBRARY_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/lib:/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo2/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib _=/usr/bin/env /usr/bin/cmake --build /home/hi3516/Desktop/ROS2/ws02_03/build/cpp02_service -- -j8 -l8
+[5.852s] Invoking command in '/home/hi3516/Desktop/ROS2/ws02_03/build/cpp02_service': CMAKE_PREFIX_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo:/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo2:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic:/opt/ros/humble LD_LIBRARY_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/lib:/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo2/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib _=/usr/bin/env /usr/bin/cmake --install /home/hi3516/Desktop/ROS2/ws02_03/build/cpp02_service
+[5.869s] -- Install configuration: ""
+[5.870s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/lib/cpp02_service/cpp02_service
+[5.875s] -- Set runtime path of "/home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/lib/cpp02_service/cpp02_service" to ""
+[5.877s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/ament_index/resource_index/package_run_dependencies/cpp02_service
+[5.877s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/ament_index/resource_index/parent_prefix_path/cpp02_service
+[5.878s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/environment/ament_prefix_path.sh
+[5.879s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/environment/ament_prefix_path.dsv
+[5.879s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/environment/path.sh
+[5.881s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/environment/path.dsv
+[5.881s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/local_setup.bash
+[5.882s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/local_setup.sh
+[5.883s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/local_setup.zsh
+[5.884s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/local_setup.dsv
+[5.885s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/package.dsv
+[5.886s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/ament_index/resource_index/packages/cpp02_service
+[5.887s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/cmake/cpp02_serviceConfig.cmake
+[5.888s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/cmake/cpp02_serviceConfig-version.cmake
+[5.888s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/package.xml
+[5.893s] Invoked command in '/home/hi3516/Desktop/ROS2/ws02_03/build/cpp02_service' returned '0': CMAKE_PREFIX_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo:/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo2:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic:/opt/ros/humble LD_LIBRARY_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/lib:/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo2/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib _=/usr/bin/env /usr/bin/cmake --install /home/hi3516/Desktop/ROS2/ws02_03/build/cpp02_service

@@ -1,6 +1,7 @@
 {
   "package_name": "base_interfaces_demo",
   "non_idl_tuples": [
-    "/home/hi3516/Desktop/ROS2/ws02_03/src/base_interfaces_demo:msg/Student.msg"
+    "/home/hi3516/Desktop/ROS2/ws02_03/src/base_interfaces_demo:msg/Student.msg",
+    "/home/hi3516/Desktop/ROS2/ws02_03/src/base_interfaces_demo:srv/AddInts.srv"
   ]
 }

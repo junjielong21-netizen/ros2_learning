@@ -1,6 +1,0 @@
-[0.000000] (-) TimerEvent: {}
-[0.000235] (-) JobUnselected: {'identifier': 'base_interfaces_demo'}
-[0.000308] (-) JobUnselected: {'identifier': 'base_interfaces_demo2'}
-[0.000346] (-) JobUnselected: {'identifier': 'cpp01_topic'}
-[0.000382] (-) JobUnselected: {'identifier': 'cpp02_service'}
-[0.000418] (-) EventReactorShutdown: {}

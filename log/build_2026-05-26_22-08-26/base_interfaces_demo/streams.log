@@ -1,0 +1,54 @@
+[0.033s] Invoking command in '/home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake /home/hi3516/Desktop/ROS2/ws02_03/src/base_interfaces_demo -DCMAKE_INSTALL_PREFIX=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo
+[0.056s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.258s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.261s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.265s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.311s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.609s] [31mCMake Error at /opt/ros/humble/share/rosidl_adapter/cmake/rosidl_adapt_interfaces.cmake:59 (message):
+[0.609s]   execute_process(/usr/bin/python3 -m rosidl_adapter --package-name
+[0.609s]   base_interfaces_demo --arguments-file
+[0.610s]   /home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo/rosidl_adapter__arguments__base_interfaces_demo.json
+[0.610s]   --output-dir
+[0.610s]   /home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo/rosidl_adapter/base_interfaces_demo
+[0.610s]   --output-file
+[0.611s]   /home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo/rosidl_adapter/base_interfaces_demo.idls)
+[0.611s]   returned error code 1:
+[0.611s] 
+[0.611s]   Error processing 'int num1' of 'base_interfaces_demo/AddInts_Request':
+[0.611s]   ''int' is an invalid message name.  It should have the pattern
+[0.612s] -- Configuring incomplete, errors occurred!
+[0.612s] See also "/home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo/CMakeFiles/CMakeOutput.log".
+[0.612s]   '^[A-Z][A-Za-z0-9]*$''
+[0.612s] 
+[0.612s]   Traceback (most recent call last):
+[0.613s] 
+[0.613s]     File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[0.613s]       return _run_code(code, main_globals, None,
+[0.613s]     File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[0.613s]       exec(code, run_globals)
+[0.613s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/__main__.py", line 19, in <module>
+[0.613s]       sys.exit(main())
+[0.614s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/main.py", line 53, in main
+[0.614s]       abs_idl_file = convert_to_idl(
+[0.614s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/__init__.py", line 24, in convert_to_idl
+[0.614s]       return convert_srv_to_idl(
+[0.614s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/srv/__init__.py", line 28, in convert_srv_to_idl
+[0.614s]       srv = parse_service_string(package_name, input_file.stem, content)
+[0.614s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/parser.py", line 859, in parse_service_string
+[0.614s]       request_message = parse_message_string(
+[0.615s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/parser.py", line 520, in parse_message_string
+[0.615s]       Type(type_string, context_package_name=pkg_name),
+[0.615s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/parser.py", line 277, in __init__
+[0.615s]       super(Type, self).__init__(
+[0.615s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/parser.py", line 205, in __init__
+[0.616s]       raise InvalidResourceName(
+[0.616s] 
+[0.616s]   rosidl_adapter.parser.InvalidResourceName: 'int' is an invalid message
+[0.616s]   name.  It should have the pattern '^[A-Z][A-Za-z0-9]*$'
+[0.616s] 
+[0.616s] Call Stack (most recent call first):
+[0.616s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:130 (rosidl_adapt_interfaces)
+[0.616s]   CMakeLists.txt:15 (rosidl_generate_interfaces)
+[0.617s] 
+[0.617s] [0m
+[0.623s] Invoked command in '/home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake /home/hi3516/Desktop/ROS2/ws02_03/src/base_interfaces_demo -DCMAKE_INSTALL_PREFIX=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo

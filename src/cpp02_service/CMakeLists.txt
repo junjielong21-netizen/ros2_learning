@@ -8,7 +8,7 @@ endif()
 # find dependencies
 find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
-find_package(base_interfaces_demo2 REQUIRED)
+find_package(base_interfaces_demo REQUIRED)
 
 add_executable(cpp02_service src/cpp02_service.cpp)
 target_include_directories(cpp02_service PUBLIC
@@ -18,7 +18,7 @@ target_compile_features(cpp02_service PUBLIC c_std_99 cxx_std_17)  # Require C99
 ament_target_dependencies(
   cpp02_service
   "rclcpp"
-  "base_interfaces_demo2"
+  "base_interfaces_demo"
 )
 
 install(TARGETS cpp02_service

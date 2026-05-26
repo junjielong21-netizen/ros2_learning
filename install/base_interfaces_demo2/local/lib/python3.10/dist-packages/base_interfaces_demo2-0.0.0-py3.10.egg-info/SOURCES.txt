@@ -1,6 +1,0 @@
-setup.py
-base_interfaces_demo2/__init__.py
-base_interfaces_demo2.egg-info/PKG-INFO
-base_interfaces_demo2.egg-info/SOURCES.txt
-base_interfaces_demo2.egg-info/dependency_links.txt
-base_interfaces_demo2.egg-info/top_level.txt

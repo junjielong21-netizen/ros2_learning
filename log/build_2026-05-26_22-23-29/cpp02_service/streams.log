@@ -1,0 +1,26 @@
+[0.043s] Invoking command in '/home/hi3516/Desktop/ROS2/ws02_03/build/cpp02_service': CMAKE_PREFIX_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo:/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo2:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic:/opt/ros/humble LD_LIBRARY_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/lib:/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo2/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib _=/usr/bin/env /usr/bin/cmake --build /home/hi3516/Desktop/ROS2/ws02_03/build/cpp02_service -- -j8 -l8
+[0.177s] [35m[1mConsolidate compiler generated dependencies of target cpp02_service[0m
+[0.244s] [ 50%] [32mBuilding CXX object CMakeFiles/cpp02_service.dir/src/cpp02_service.cpp.o[0m
+[4.957s] [100%] [32m[1mLinking CXX executable cpp02_service[0m
+[5.270s] [100%] Built target cpp02_service
+[5.298s] Invoked command in '/home/hi3516/Desktop/ROS2/ws02_03/build/cpp02_service' returned '0': CMAKE_PREFIX_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo:/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo2:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic:/opt/ros/humble LD_LIBRARY_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/lib:/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo2/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib _=/usr/bin/env /usr/bin/cmake --build /home/hi3516/Desktop/ROS2/ws02_03/build/cpp02_service -- -j8 -l8
+[5.325s] Invoking command in '/home/hi3516/Desktop/ROS2/ws02_03/build/cpp02_service': CMAKE_PREFIX_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo:/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo2:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic:/opt/ros/humble LD_LIBRARY_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/lib:/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo2/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib _=/usr/bin/env /usr/bin/cmake --install /home/hi3516/Desktop/ROS2/ws02_03/build/cpp02_service
+[5.344s] -- Install configuration: ""
+[5.345s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/lib/cpp02_service/cpp02_service
+[5.350s] -- Set runtime path of "/home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/lib/cpp02_service/cpp02_service" to ""
+[5.351s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/ament_index/resource_index/package_run_dependencies/cpp02_service
+[5.351s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/ament_index/resource_index/parent_prefix_path/cpp02_service
+[5.352s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/environment/ament_prefix_path.sh
+[5.355s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/environment/ament_prefix_path.dsv
+[5.356s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/environment/path.sh
+[5.356s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/environment/path.dsv
+[5.356s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/local_setup.bash
+[5.356s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/local_setup.sh
+[5.356s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/local_setup.zsh
+[5.356s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/local_setup.dsv
+[5.356s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/package.dsv
+[5.356s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/ament_index/resource_index/packages/cpp02_service
+[5.357s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/cmake/cpp02_serviceConfig.cmake
+[5.357s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/cmake/cpp02_serviceConfig-version.cmake
+[5.357s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/package.xml
+[5.364s] Invoked command in '/home/hi3516/Desktop/ROS2/ws02_03/build/cpp02_service' returned '0': CMAKE_PREFIX_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo:/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo2:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp01_topic:/opt/ros/humble LD_LIBRARY_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/lib:/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo2/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib _=/usr/bin/env /usr/bin/cmake --install /home/hi3516/Desktop/ROS2/ws02_03/build/cpp02_service
