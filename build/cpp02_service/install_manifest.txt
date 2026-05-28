@@ -1,4 +1,5 @@
 /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/lib/cpp02_service/cpp02_service
+/home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/lib/cpp02_service/cpp02_client
 /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/ament_index/resource_index/package_run_dependencies/cpp02_service
 /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/ament_index/resource_index/parent_prefix_path/cpp02_service
 /home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service/share/cpp02_service/environment/ament_prefix_path.sh

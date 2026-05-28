@@ -73,6 +73,8 @@ base_interfaces_demo__rs/CMakeFiles/base_interfaces_demo__rs: rosidl_generator_r
 base_interfaces_demo__rs/CMakeFiles/base_interfaces_demo__rs: rosidl_generator_rs/base_interfaces_demo/rust/src/msg/rmw.rs
 base_interfaces_demo__rs/CMakeFiles/base_interfaces_demo__rs: rosidl_generator_rs/base_interfaces_demo/rust/src/srv.rs
 base_interfaces_demo__rs/CMakeFiles/base_interfaces_demo__rs: rosidl_generator_rs/base_interfaces_demo/rust/src/srv/rmw.rs
+base_interfaces_demo__rs/CMakeFiles/base_interfaces_demo__rs: rosidl_generator_rs/base_interfaces_demo/rust/src/action.rs
+base_interfaces_demo__rs/CMakeFiles/base_interfaces_demo__rs: rosidl_generator_rs/base_interfaces_demo/rust/src/action/rmw.rs
 
 rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs: /opt/ros/humble/lib/rosidl_generator_rs/rosidl_generator_rs
 rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs: /opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_generator_rs/__init__.py
@@ -88,8 +90,17 @@ rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs: /opt/ros/humble/share/
 rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/srv_rmw.rs.em
 rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs: rosidl_adapter/base_interfaces_demo/msg/Student.idl
 rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs: rosidl_adapter/base_interfaces_demo/srv/AddInts.idl
+rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs: rosidl_adapter/base_interfaces_demo/action/Progress.idl
 rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs: rosidl_adapter/base_interfaces_demo/msg/Student.idl
 rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs: rosidl_adapter/base_interfaces_demo/srv/AddInts.idl
+rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs: rosidl_adapter/base_interfaces_demo/action/Progress.idl
+rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs: /opt/ros/humble/share/action_msgs/msg/GoalInfo.idl
+rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs: /opt/ros/humble/share/action_msgs/msg/GoalStatus.idl
+rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs: /opt/ros/humble/share/action_msgs/msg/GoalStatusArray.idl
+rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs: /opt/ros/humble/share/action_msgs/srv/CancelGoal.idl
+rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs: /opt/ros/humble/share/builtin_interfaces/msg/Duration.idl
+rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs: /opt/ros/humble/share/builtin_interfaces/msg/Time.idl
+rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs: /opt/ros/humble/share/unique_identifier_msgs/msg/UUID.idl
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating Rust code for ROS interfaces"
 	cd /home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo/base_interfaces_demo__rs && /usr/bin/python3 /opt/ros/humble/share/rosidl_generator_rs/cmake/../../../lib/rosidl_generator_rs/rosidl_generator_rs --generator-arguments-file /home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo/rosidl_generator_rs__arguments.json --typesupport-impls "rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c;rosidl_typesupport_c"
 
@@ -111,9 +122,17 @@ rosidl_generator_rs/base_interfaces_demo/rust/src/srv.rs: rosidl_generator_rs/ba
 rosidl_generator_rs/base_interfaces_demo/rust/src/srv/rmw.rs: rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/base_interfaces_demo/rust/src/srv/rmw.rs
 
+rosidl_generator_rs/base_interfaces_demo/rust/src/action.rs: rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/base_interfaces_demo/rust/src/action.rs
+
+rosidl_generator_rs/base_interfaces_demo/rust/src/action/rmw.rs: rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/base_interfaces_demo/rust/src/action/rmw.rs
+
 base_interfaces_demo__rs: base_interfaces_demo__rs/CMakeFiles/base_interfaces_demo__rs
 base_interfaces_demo__rs: rosidl_generator_rs/base_interfaces_demo/rust/Cargo.toml
 base_interfaces_demo__rs: rosidl_generator_rs/base_interfaces_demo/rust/build.rs
+base_interfaces_demo__rs: rosidl_generator_rs/base_interfaces_demo/rust/src/action.rs
+base_interfaces_demo__rs: rosidl_generator_rs/base_interfaces_demo/rust/src/action/rmw.rs
 base_interfaces_demo__rs: rosidl_generator_rs/base_interfaces_demo/rust/src/lib.rs
 base_interfaces_demo__rs: rosidl_generator_rs/base_interfaces_demo/rust/src/msg.rs
 base_interfaces_demo__rs: rosidl_generator_rs/base_interfaces_demo/rust/src/msg/rmw.rs

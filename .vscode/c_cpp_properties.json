@@ -9,7 +9,11 @@
                 "${workspaceFolder}/install/base_interfaces_demo/include/base_interfaces_demo",
                 "/opt/ros/humble/include/rosidl_runtime_cpp",
                 "/opt/ros/humble/include/rcl",
-                "${workspaceFolder}/install/base_interfaces_demo2/include/base_interfaces_demo2"
+                "/opt/ros/humble/include/rosidl_runtime_c",
+                "/opt/ros/humble/include/rcutils",
+                "/opt/ros/humble/include/rmw",
+                "/opt/ros/humble/include/rcl_yaml_param_parser",
+                "/opt/ros/humble/include/rosidl_typesupport_interface"
             ],
             "defines": [],
             "compilerPath": "/usr/bin/gcc",

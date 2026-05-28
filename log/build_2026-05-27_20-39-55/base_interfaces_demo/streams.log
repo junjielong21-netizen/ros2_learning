@@ -1,0 +1,223 @@
+[0.023s] Invoking command in '/home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo': CMAKE_PREFIX_PATH=/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo -- -j8 -l8
+[0.113s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.345s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.348s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.357s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.408s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.874s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.190s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.664s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.715s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.761s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.761s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.761s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.886s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.904s] -- Configuring done
+[2.020s] -- Generating done
+[2.050s] -- Build files have been written to: /home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo
+[2.151s] [35m[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_generator_c[0m
+[2.206s] [  2%] Built target base_interfaces_demo__rs
+[2.216s] [ 12%] Built target base_interfaces_demo__rosidl_generator_c
+[2.217s] [ 15%] Built target base_interfaces_demo__cpp
+[2.221s] [ 15%] Built target ament_cmake_python_copy_base_interfaces_demo
+[2.266s] [35m[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_typesupport_c[0m
+[2.273s] [35m[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_typesupport_fastrtps_c[0m
+[2.275s] [35m[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_typesupport_introspection_c[0m
+[2.290s] [35m[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_typesupport_introspection_cpp[0m
+[2.294s] [35m[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_typesupport_fastrtps_cpp[0m
+[2.297s] [35m[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_typesupport_cpp[0m
+[2.346s] [ 25%] Built target base_interfaces_demo__rosidl_typesupport_fastrtps_c
+[2.365s] [ 35%] Built target base_interfaces_demo__rosidl_typesupport_introspection_c
+[2.373s] [ 47%] Built target base_interfaces_demo__rosidl_typesupport_introspection_cpp
+[2.374s] [ 55%] Built target base_interfaces_demo__rosidl_typesupport_c
+[2.379s] [ 65%] Built target base_interfaces_demo__rosidl_typesupport_fastrtps_cpp
+[2.396s] [ 75%] Built target base_interfaces_demo__rosidl_typesupport_cpp
+[2.459s] [ 75%] Built target base_interfaces_demo
+[2.521s] [ 77%] Built target base_interfaces_demo__py
+[2.551s] [35m[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_generator_py[0m
+[2.604s] [ 85%] Built target base_interfaces_demo__rosidl_generator_py
+[2.646s] [35m[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_typesupport_fastrtps_c__pyext[0m
+[2.660s] [35m[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_typesupport_introspection_c__pyext[0m
+[2.678s] [35m[1mConsolidate compiler generated dependencies of target base_interfaces_demo__rosidl_typesupport_c__pyext[0m
+[2.705s] [ 90%] Built target base_interfaces_demo__rosidl_typesupport_fastrtps_c__pyext
+[2.717s] [ 95%] Built target base_interfaces_demo__rosidl_typesupport_introspection_c__pyext
+[2.721s] [100%] Built target base_interfaces_demo__rosidl_typesupport_c__pyext
+[2.742s] running egg_info
+[2.744s] writing base_interfaces_demo.egg-info/PKG-INFO
+[2.744s] writing dependency_links to base_interfaces_demo.egg-info/dependency_links.txt
+[2.744s] writing top-level names to base_interfaces_demo.egg-info/top_level.txt
+[2.747s] reading manifest file 'base_interfaces_demo.egg-info/SOURCES.txt'
+[2.748s] writing manifest file 'base_interfaces_demo.egg-info/SOURCES.txt'
+[2.790s] [100%] Built target ament_cmake_python_build_base_interfaces_demo_egg
+[2.820s] Invoked command in '/home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo -- -j8 -l8
+[2.845s] Invoking command in '/home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo': CMAKE_PREFIX_PATH=/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --install /home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo
+[2.866s] -- Install configuration: ""
+[2.867s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/ament_index/resource_index/rosidl_interfaces/base_interfaces_demo
+[2.867s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[2.868s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[2.869s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[2.869s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__struct.h
+[2.870s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.h
+[2.870s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__functions.c
+[2.871s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__functions.h
+[2.872s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_generator_c__visibility_control.h
+[2.872s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/student.h
+[2.872s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv
+[2.873s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail
+[2.873s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__struct.h
+[2.873s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__functions.c
+[2.873s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__functions.h
+[2.873s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__type_support.h
+[2.873s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/add_ints.h
+[2.874s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/environment/library_path.sh
+[2.874s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/environment/library_path.dsv
+[2.875s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_generator_c.so
+[2.877s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[2.877s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[2.877s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[2.878s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[2.878s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_fastrtps_c.h
+[2.878s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv
+[2.879s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail
+[2.879s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__rosidl_typesupport_fastrtps_c.h
+[2.881s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_fastrtps_c.so
+[2.881s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[2.882s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[2.882s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[2.882s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.c
+[2.883s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_introspection_c.h
+[2.883s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[2.883s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv
+[2.883s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail
+[2.884s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__type_support.c
+[2.884s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__rosidl_typesupport_introspection_c.h
+[2.884s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_introspection_c.so
+[2.886s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_c.so
+[2.887s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[2.887s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[2.888s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[2.891s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.hpp
+[2.891s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__builder.hpp
+[2.891s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__traits.hpp
+[2.892s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__struct.hpp
+[2.892s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.892s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/student.hpp
+[2.892s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv
+[2.892s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail
+[2.892s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__builder.hpp
+[2.893s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__traits.hpp
+[2.893s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__struct.hpp
+[2.893s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__type_support.hpp
+[2.893s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/add_ints.hpp
+[2.894s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[2.894s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[2.895s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[2.895s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_fastrtps_cpp.hpp
+[2.895s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/dds_fastrtps
+[2.896s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.896s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv
+[2.896s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail
+[2.896s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__rosidl_typesupport_fastrtps_cpp.hpp
+[2.896s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/dds_fastrtps
+[2.896s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_fastrtps_cpp.so
+[2.897s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[2.897s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[2.897s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[2.897s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.cpp
+[2.897s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_introspection_cpp.hpp
+[2.898s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv
+[2.898s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail
+[2.898s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__rosidl_typesupport_introspection_cpp.hpp
+[2.898s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__type_support.cpp
+[2.898s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_introspection_cpp.so
+[2.899s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_cpp.so
+[2.900s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/environment/pythonpath.sh
+[2.900s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/environment/pythonpath.dsv
+[2.901s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo-0.0.0-py3.10.egg-info
+[2.901s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo-0.0.0-py3.10.egg-info/SOURCES.txt
+[2.901s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo-0.0.0-py3.10.egg-info/dependency_links.txt
+[2.903s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo-0.0.0-py3.10.egg-info/top_level.txt
+[2.903s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo-0.0.0-py3.10.egg-info/PKG-INFO
+[2.904s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo
+[2.904s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.905s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_fastrtps_c.c
+[2.906s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_c.c
+[2.906s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/msg
+[2.906s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/msg/__init__.py
+[2.907s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/msg/_student_s.c
+[2.907s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/msg/_student.py
+[2.907s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/libbase_interfaces_demo__rosidl_generator_py.so
+[2.907s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.907s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/__init__.py
+[2.908s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_introspection_c.c
+[2.909s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.909s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/srv
+[2.909s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/srv/__init__.py
+[2.909s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/srv/_add_ints.py
+[2.910s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/srv/_add_ints_s.c
+[2.963s] Listing '/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo'...
+[2.963s] Compiling '/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/__init__.py'...
+[2.963s] Listing '/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/msg'...
+[2.964s] Listing '/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/srv'...
+[2.968s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.971s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.973s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/local/lib/python3.10/dist-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.975s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_generator_py.so
+[2.976s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/ament_index/resource_index/rust_packages/base_interfaces_demo
+[2.977s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/rust
+[2.977s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/rust/src
+[2.978s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/rust/src/srv.rs
+[2.978s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/rust/src/msg
+[2.979s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/rust/src/msg/rmw.rs
+[2.979s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/rust/src/lib.rs
+[2.979s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/rust/src/msg.rs
+[2.982s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/rust/src/srv
+[2.982s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/rust/src/srv/rmw.rs
+[2.983s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/rust/build.rs
+[2.984s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/rust/Cargo.toml
+[2.984s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/msg/Student.idl
+[2.984s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/srv/AddInts.idl
+[2.985s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/msg/Student.msg
+[2.985s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/srv/AddInts.srv
+[2.986s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/srv/AddInts_Request.msg
+[2.987s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/srv/AddInts_Response.msg
+[2.987s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/ament_index/resource_index/package_run_dependencies/base_interfaces_demo
+[2.988s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/ament_index/resource_index/parent_prefix_path/base_interfaces_demo
+[2.989s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/environment/ament_prefix_path.sh
+[2.991s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/environment/ament_prefix_path.dsv
+[2.991s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/environment/path.sh
+[2.992s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/environment/path.dsv
+[2.992s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.bash
+[2.992s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.sh
+[2.993s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.zsh
+[2.993s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.dsv
+[2.995s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/package.dsv
+[2.995s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/ament_index/resource_index/packages/base_interfaces_demo
+[2.996s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_cExport.cmake
+[2.996s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_cExport-noconfig.cmake
+[2.997s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cExport.cmake
+[2.998s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[2.998s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cExport.cmake
+[2.999s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[2.999s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cExport.cmake
+[3.000s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cExport-noconfig.cmake
+[3.000s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_cppExport.cmake
+[3.001s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cppExport.cmake
+[3.001s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[3.002s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cppExport.cmake
+[3.002s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[3.003s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cppExport.cmake
+[3.003s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cppExport-noconfig.cmake
+[3.004s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_pyExport.cmake
+[3.004s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_pyExport-noconfig.cmake
+[3.005s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/rosidl_cmake-extras.cmake
+[3.006s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.006s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_libraries-extras.cmake
+[3.006s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_targets-extras.cmake
+[3.006s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[3.007s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.007s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[3.008s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demoConfig.cmake
+[3.008s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demoConfig-version.cmake
+[3.008s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo/share/base_interfaces_demo/package.xml
+[3.017s] Invoked command in '/home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --install /home/hi3516/Desktop/ROS2/ws02_03/build/base_interfaces_demo

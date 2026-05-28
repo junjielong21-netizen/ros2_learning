@@ -670,4 +670,5 @@ set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/uninstall.dir/DependInfo.cmake"
   "CMakeFiles/cpp02_service_uninstall.dir/DependInfo.cmake"
   "CMakeFiles/cpp02_service.dir/DependInfo.cmake"
+  "CMakeFiles/cpp02_client.dir/DependInfo.cmake"
   )

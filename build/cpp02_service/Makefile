@@ -210,6 +210,43 @@ cpp02_service/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/cpp02_service.dir/build.make CMakeFiles/cpp02_service.dir/build
 .PHONY : cpp02_service/fast
 
+#=============================================================================
+# Target rules for targets named cpp02_client
+
+# Build rule for target.
+cpp02_client: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 cpp02_client
+.PHONY : cpp02_client
+
+# fast build rule for target.
+cpp02_client/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/cpp02_client.dir/build.make CMakeFiles/cpp02_client.dir/build
+.PHONY : cpp02_client/fast
+
+src/cpp02_client.o: src/cpp02_client.cpp.o
+.PHONY : src/cpp02_client.o
+
+# target to build an object file
+src/cpp02_client.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/cpp02_client.dir/build.make CMakeFiles/cpp02_client.dir/src/cpp02_client.cpp.o
+.PHONY : src/cpp02_client.cpp.o
+
+src/cpp02_client.i: src/cpp02_client.cpp.i
+.PHONY : src/cpp02_client.i
+
+# target to preprocess a source file
+src/cpp02_client.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/cpp02_client.dir/build.make CMakeFiles/cpp02_client.dir/src/cpp02_client.cpp.i
+.PHONY : src/cpp02_client.cpp.i
+
+src/cpp02_client.s: src/cpp02_client.cpp.s
+.PHONY : src/cpp02_client.s
+
+# target to generate assembly for a file
+src/cpp02_client.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/cpp02_client.dir/build.make CMakeFiles/cpp02_client.dir/src/cpp02_client.cpp.s
+.PHONY : src/cpp02_client.cpp.s
+
 src/cpp02_service.o: src/cpp02_service.cpp.o
 .PHONY : src/cpp02_service.o
 
@@ -249,7 +286,11 @@ help:
 	@echo "... test"
 	@echo "... cpp02_service_uninstall"
 	@echo "... uninstall"
+	@echo "... cpp02_client"
 	@echo "... cpp02_service"
+	@echo "... src/cpp02_client.o"
+	@echo "... src/cpp02_client.i"
+	@echo "... src/cpp02_client.s"
 	@echo "... src/cpp02_service.o"
 	@echo "... src/cpp02_service.i"
 	@echo "... src/cpp02_service.s"

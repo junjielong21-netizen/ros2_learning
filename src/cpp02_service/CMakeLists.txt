@@ -11,17 +11,26 @@ find_package(rclcpp REQUIRED)
 find_package(base_interfaces_demo REQUIRED)
 
 add_executable(cpp02_service src/cpp02_service.cpp)
+add_executable(cpp02_client src/cpp02_client.cpp)
 target_include_directories(cpp02_service PUBLIC
   $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
   $<INSTALL_INTERFACE:include>)
 target_compile_features(cpp02_service PUBLIC c_std_99 cxx_std_17)  # Require C99 and C++17
+target_compile_features(cpp02_client PUBLIC cxx_std_17)
 ament_target_dependencies(
-  cpp02_service
+  "cpp02_service"
+  "rclcpp"
+  "base_interfaces_demo"
+)
+ament_target_dependencies(
+  "cpp02_client"
   "rclcpp"
   "base_interfaces_demo"
 )
 
-install(TARGETS cpp02_service
+install(TARGETS 
+  cpp02_service
+  cpp02_client
   DESTINATION lib/${PROJECT_NAME})
 
 if(BUILD_TESTING)
