@@ -28,9 +28,19 @@
 //1.rclcpp...头文件包含Node类和ROS2客户端库的功能
 //2.rclcpp_action...头文件包含ActionServer类和ROS2动作通信库的功能
 //3.base_interfaces_demo/action/progress.hpp...头文件包含Progress动作接口类型
+//4.base_interfaces_demo/action/detail/progress__struct.hpp...头文件包含Progress动作接口类型的结构体定义
+//5.memory...头文件包含智能指针
+//6.rate...头文件包含Rate类，用于控制循环频率
+//7.thread...头文件包含线程类，用于创建线程
 #include "rclcpp/rclcpp.hpp"
 #include "rclcpp_action/rclcpp_action.hpp"
 #include "base_interfaces_demo/action/progress.hpp"
+#include <base_interfaces_demo/action/detail/progress__struct.hpp>
+#include <memory>
+#include <rclcpp/rate.hpp>
+#include <rclcpp/utilities.hpp>
+#include <thread>
+
 
 using base_interfaces_demo::action::Progress;
 using GoalHandleProgress = rclcpp_action::ServerGoalHandle<Progress>;
@@ -49,6 +59,7 @@ class ProgressActionServer : public rclcpp::Node
 {
 public:
   ProgressActionServer():Node("progress_action_server"){
+    RCLCPP_INFO(this->get_logger(), "动作服务端节点启动");
     action_server_ = rclcpp_action::create_server<Progress>(
       this,
       "action_progress",
@@ -60,65 +71,56 @@ public:
 private:
   //动作服务端对象
   rclcpp_action::Server<Progress>::SharedPtr action_server_;
-
-  rclcpp_action::GoalResponse handle_goal(
-    const rclcpp_action::GoalUUID & uuid,
-    std::shared_ptr<const Progress::Goal> goal)
-  {
-    (void)uuid;
-    RCLCPP_INFO(this->get_logger(), "收到动作目标值: %ld", goal->num);
-
-    if (goal->num <= 0) {
-      RCLCPP_WARN(this->get_logger(), "目标值必须大于0，当前目标值: %ld", goal->num);
+  //目标请求回调函数:检查目标值是否大于1.
+  rclcpp_action::GoalResponse handle_goal(const rclcpp_action::GoalUUID& goal_uuid,\
+  std::shared_ptr<const Progress::Goal> goal){
+    (void) goal_uuid;
+    int64_t target = goal->num;
+    if(target <= 1){
+      RCLCPP_ERROR(this->get_logger(), "目标值必须大于1");
       return rclcpp_action::GoalResponse::REJECT;
     }
-
     return rclcpp_action::GoalResponse::ACCEPT_AND_EXECUTE;
   }
-
-  rclcpp_action::CancelResponse handle_cancel(
-    const std::shared_ptr<GoalHandleProgress> goal_handle)
-  {
-    (void)goal_handle;
-    RCLCPP_INFO(this->get_logger(), "收到取消动作目标请求");
+  //取消请求回调函数:打印日志，接受取消请求.
+  rclcpp_action::CancelResponse handle_cancel(std::shared_ptr<GoalHandleProgress> goal_handle){
+    (void) goal_handle;
+    RCLCPP_INFO(this->get_logger(), "取消目标");
     return rclcpp_action::CancelResponse::ACCEPT;
   }
 
-  void handle_accepted(const std::shared_ptr<GoalHandleProgress> goal_handle)
-  {
-    std::thread{
-      std::bind(&ProgressActionServer::execute, this, std::placeholders::_1),
-      goal_handle
-    }.detach();
+  //接受目标后的回调函数:启动一个新的线程来执行目标
+  void handle_accepted(std::shared_ptr<GoalHandleProgress> goal_handle){
+    std::thread(std::bind(&ProgressActionServer::execute_goal, this, goal_handle)).detach();
   }
-
-  void execute(const std::shared_ptr<GoalHandleProgress> goal_handle)
-  {
-    const auto goal = goal_handle->get_goal();
-    auto feedback = std::make_shared<Progress::Feedback>();
-    auto result = std::make_shared<Progress::Result>();
+  //执行目标的线程函数
+  void execute_goal(std::shared_ptr<GoalHandleProgress> goal_handle){
+    //生成连续时间反馈
+    auto goal = goal_handle->get_goal();
+    rclcpp::Rate rate(10.0);
+    std::shared_ptr<Progress::Feedback> feedback = std::make_shared<Progress::Feedback>();
+    std::shared_ptr<Progress::Result> result = std::make_shared<Progress::Result>();
     int64_t sum = 0;
-    rclcpp::Rate loop_rate(1);
-
-    for (int64_t i = 1; i <= goal->num; ++i) {
-      if (goal_handle->is_canceling()) {
+    
+    for(int i=0;i<goal->num;i++){
+      sum += i;
+      //如果用户取消，则停止执行目标并反馈取消结果给客户端
+      if(goal_handle->is_canceling()){
         result->sum = sum;
+        RCLCPP_INFO(this->get_logger(), "用户取消目标");
         goal_handle->canceled(result);
-        RCLCPP_INFO(this->get_logger(), "动作目标已取消，当前累加结果: %ld", sum);
         return;
       }
-
-      sum += i;
-      feedback->progress = static_cast<double>(i) / goal->num;
+      feedback->progress = double(i)/goal->num;
       goal_handle->publish_feedback(feedback);
-      RCLCPP_INFO(this->get_logger(), "当前进度: %.2f%%", feedback->progress * 100.0);
-      loop_rate.sleep();
+      RCLCPP_INFO(this->get_logger(), "当前进度: %f", feedback->progress);
+      rate.sleep();
     }
-
-    if (rclcpp::ok()) {
+    //生成最终结果
+    if(rclcpp::ok()){
       result->sum = sum;
+      RCLCPP_INFO(this->get_logger(), "目标执行完成，结果为: %ld", result->sum);
       goal_handle->succeed(result);
-      RCLCPP_INFO(this->get_logger(), "动作目标执行完成，最终累加结果: %ld", sum);
     }
   }
 };
