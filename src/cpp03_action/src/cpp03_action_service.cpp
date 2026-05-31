@@ -97,7 +97,7 @@ private:
   void execute_goal(std::shared_ptr<GoalHandleProgress> goal_handle){
     //生成连续时间反馈
     auto goal = goal_handle->get_goal();
-    rclcpp::Rate rate(10.0);
+    rclcpp::Rate rate(1.0);
     std::shared_ptr<Progress::Feedback> feedback = std::make_shared<Progress::Feedback>();
     std::shared_ptr<Progress::Result> result = std::make_shared<Progress::Result>();
     int64_t sum = 0;
@@ -113,13 +113,13 @@ private:
       }
       feedback->progress = double(i)/goal->num;
       goal_handle->publish_feedback(feedback);
-      RCLCPP_INFO(this->get_logger(), "当前进度: %f", feedback->progress);
+      RCLCPP_INFO(this->get_logger(), "当前进度: %.2f%%", (feedback->progress)*100);
       rate.sleep();
     }
     //生成最终结果
     if(rclcpp::ok()){
       result->sum = sum;
-      RCLCPP_INFO(this->get_logger(), "目标执行完成，结果为: %ld", result->sum);
+      RCLCPP_INFO(this->get_logger(), "当前进度:100%%，目标执行完成，结果为: %ld", result->sum);
       goal_handle->succeed(result);
     }
   }

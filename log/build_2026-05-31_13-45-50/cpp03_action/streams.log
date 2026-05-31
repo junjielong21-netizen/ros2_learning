@@ -1,0 +1,40 @@
+[0.020s] Invoking command in '/home/hi3516/Desktop/ROS2/ws02_03/build/cpp03_action': CMAKE_PREFIX_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/hi3516/Desktop/ROS2/ws02_03/build/cpp03_action -- -j8 -l8
+[0.079s] [35m[1mConsolidate compiler generated dependencies of target cpp03_action_client[0m
+[0.079s] [35m[1mConsolidate compiler generated dependencies of target cpp03_action_service[0m
+[0.098s] [ 75%] [32mBuilding CXX object CMakeFiles/cpp03_action_client.dir/src/cpp03_action_client.cpp.o[0m
+[0.099s] [ 75%] Built target cpp03_action_service
+[2.268s] [01m[K/home/hi3516/Desktop/ROS2/ws02_03/src/cpp03_action/src/cpp03_action_client.cpp:[m[K In member function ‘[01m[Kvoid ProgressActionClient::handle_feedback(rclcpp_action::ClientGoalHandle<base_interfaces_demo::action::Progress>::SharedPtr, std::shared_ptr<const base_interfaces_demo::action::Progress_Feedback_<std::allocator<void> > >)[m[K’:
+[2.268s] [01m[K/home/hi3516/Desktop/ROS2/ws02_03/src/cpp03_action/src/cpp03_action_client.cpp:73:77:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.268s]    73 |   void handle_feedback([01;35m[Krclcpp_action::ClientGoalHandle<Progress>::SharedPtr goal_handle[m[K,const std::shared_ptr<const Progress::Feedback> feedback){
+[2.268s]       |                        [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[2.268s] [01m[K/home/hi3516/Desktop/ROS2/ws02_03/src/cpp03_action/src/cpp03_action_client.cpp:73:137:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kfeedback[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.268s]    73 |   void handle_feedback(rclcpp_action::ClientGoalHandle<Progress>::SharedPtr goal_handle,[01;35m[Kconst std::shared_ptr<const Progress::Feedback> feedback[m[K){
+[2.269s]       |                                                                                         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[2.269s] [01m[K/home/hi3516/Desktop/ROS2/ws02_03/src/cpp03_action/src/cpp03_action_client.cpp:[m[K In member function ‘[01m[Kvoid ProgressActionClient::handle_result(const rclcpp_action::ClientGoalHandle<base_interfaces_demo::action::Progress>::WrappedResult&)[m[K’:
+[2.269s] [01m[K/home/hi3516/Desktop/ROS2/ws02_03/src/cpp03_action/src/cpp03_action_client.cpp:77:87:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kresult[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.269s]    77 |   void handle_result([01;35m[Kconst rclcpp_action::ClientGoalHandle<Progress>::WrappedResult & result[m[K){
+[2.269s]       |                      [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[3.792s] [100%] [32m[1mLinking CXX executable cpp03_action_client[0m
+[3.938s] [100%] Built target cpp03_action_client
+[3.951s] Invoked command in '/home/hi3516/Desktop/ROS2/ws02_03/build/cpp03_action' returned '0': CMAKE_PREFIX_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/hi3516/Desktop/ROS2/ws02_03/build/cpp03_action -- -j8 -l8
+[3.967s] Invoking command in '/home/hi3516/Desktop/ROS2/ws02_03/build/cpp03_action': CMAKE_PREFIX_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --install /home/hi3516/Desktop/ROS2/ws02_03/build/cpp03_action
+[3.975s] -- Install configuration: ""
+[3.975s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action/lib/cpp03_action/cpp03_action_service
+[3.975s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action/lib/cpp03_action/cpp03_action_client
+[3.976s] -- Set runtime path of "/home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action/lib/cpp03_action/cpp03_action_client" to ""
+[3.977s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action/share/ament_index/resource_index/package_run_dependencies/cpp03_action
+[3.977s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action/share/ament_index/resource_index/parent_prefix_path/cpp03_action
+[3.977s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action/share/cpp03_action/environment/ament_prefix_path.sh
+[3.977s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action/share/cpp03_action/environment/ament_prefix_path.dsv
+[3.978s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action/share/cpp03_action/environment/path.sh
+[3.978s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action/share/cpp03_action/environment/path.dsv
+[3.978s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action/share/cpp03_action/local_setup.bash
+[3.978s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action/share/cpp03_action/local_setup.sh
+[3.978s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action/share/cpp03_action/local_setup.zsh
+[3.978s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action/share/cpp03_action/local_setup.dsv
+[3.978s] -- Installing: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action/share/cpp03_action/package.dsv
+[3.978s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action/share/ament_index/resource_index/packages/cpp03_action
+[3.978s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action/share/cpp03_action/cmake/cpp03_actionConfig.cmake
+[3.978s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action/share/cpp03_action/cmake/cpp03_actionConfig-version.cmake
+[3.978s] -- Up-to-date: /home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action/share/cpp03_action/package.xml
+[3.980s] Invoked command in '/home/hi3516/Desktop/ROS2/ws02_03/build/cpp03_action' returned '0': CMAKE_PREFIX_PATH=/home/hi3516/Desktop/ROS2/ws02_03/install/base_interfaces_demo:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp03_action:/home/hi3516/Desktop/ROS2/ws02_03/install/cpp02_service:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --install /home/hi3516/Desktop/ROS2/ws02_03/build/cpp03_action
